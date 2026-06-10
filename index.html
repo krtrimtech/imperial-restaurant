@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Imperial Restaurant | Authentic South Indian Dining in Shivaji Nagar, Bengaluru</title>
+  <meta name="description" content="Imperial Restaurant — A landmark casual dining destination in Shivaji Nagar, Bengaluru serving authentic South Indian cuisine, biryani, and traditional thalis since decades. Dine-in, takeaway & delivery.">
+  <meta name="keywords" content="Imperial Restaurant, Shivaji Nagar, Bengaluru, South Indian food, biryani, dosa, thali, casual dining, restaurant near me">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍽️</text></svg>">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-icon">IR</div>
+        <span class="nav-logo-text">Imperial</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="tel:+918025588989" class="nav-cta">📞 Reserve Table</a></li>
+      </ul>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="Imperial Restaurant interior with traditional South Indian cuisine" loading="eager">
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">📍 Shivaji Nagar, Bengaluru</div>
+      <h1>A Legacy of <span>Authentic Flavours</span></h1>
+      <p class="hero-desc">Experience the timeless tradition of South Indian cuisine at Shivaji Nagar's most beloved dining destination — where every meal tells a story.</p>
+      <div class="hero-actions">
+        <a href="tel:+918025588989" class="btn-primary">📞 Reserve a Table</a>
+        <a href="#menu" class="btn-secondary">🍽️ Explore Menu</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <div class="hero-stat-value">3.7 ★</div>
+          <div class="hero-stat-label">Google Rating</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">11,000+</div>
+          <div class="hero-stat-label">Happy Reviews</div>
+        </div>
+        <div class="hero-stat">
+          <div class="hero-stat-value">₹200–400</div>
+          <div class="hero-stat-label">For Two</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-images">
+        <div class="about-img">
+          <img src="images/exterior.png" alt="Imperial Restaurant exterior" loading="lazy">
+        </div>
+        <div class="about-img">
+          <img src="images/food-spread.png" alt="South Indian food spread" loading="lazy">
+        </div>
+        <div class="about-img">
+          <img src="images/biryani.png" alt="Signature biryani" loading="lazy">
+        </div>
+        <div class="about-experience">
+          <strong>Since</strong>
+          <span>Decades of Trust</span>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <div class="section-label">Our Story</div>
+        <h2 class="section-title">Where Tradition Meets Every Plate</h2>
+        <p class="section-subtitle" style="margin-bottom: 1.5rem;">A culinary landmark in the heart of Shivaji Nagar</p>
+        <p>Imperial Restaurant has been a cherished part of Bengaluru's culinary landscape for decades. Nestled on Bowring Hospital Road in the vibrant Shivaji Nagar neighborhood, we've been serving generations of families with the authentic flavours of South India.</p>
+        <p>From our signature dosas and crispy vadas to our aromatic biryanis and traditional thalis, every dish is prepared with time-honoured recipes, the freshest ingredients, and a passion for perfection that has earned us the trust of over 11,000 loyal patrons.</p>
+        <div class="about-features">
+          <div class="about-feature">
+            <div class="about-feature-icon">🍛</div>
+            <span>Dine-In</span>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">🥡</div>
+            <span>Takeaway</span>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">🛵</div>
+            <span>Delivery</span>
+          </div>
+          <div class="about-feature">
+            <div class="about-feature-icon">👨‍👩‍👧‍👦</div>
+            <span>Family Friendly</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="menu-container">
+      <div class="menu-header reveal">
+        <div class="section-label" style="justify-content: center;">Our Menu</div>
+        <h2 class="section-title">Curated for Every Craving</h2>
+        <p class="section-subtitle">Authentic recipes passed down through generations, crafted with love</p>
+      </div>
+      <div class="menu-categories">
+        <button class="menu-cat-btn active" data-cat="all">All</button>
+        <button class="menu-cat-btn" data-cat="breakfast">Breakfast</button>
+        <button class="menu-cat-btn" data-cat="mains">Mains</button>
+        <button class="menu-cat-btn" data-cat="biryani">Biryani</button>
+        <button class="menu-cat-btn" data-cat="beverages">Beverages</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <!-- Breakfast -->
+        <div class="menu-item" data-cat="breakfast">
+          <div>
+            <div class="menu-item-name">Masala Dosa</div>
+            <div class="menu-item-desc">Crispy golden crepe filled with spiced potato masala, served with sambar & chutneys</div>
+            <span class="menu-item-tag tag-veg">● Veg</span>
+            <span class="menu-item-tag tag-popular">⭐ Popular</span>
+          </div>
+          <div class="menu-item-price">₹90</div>
+        </div>
+        <div class="menu-item" data-cat="breakfast">
+          <div>
+            <div class="menu-item-name">Idli Vada Combo</div>
+            <div class="menu-item-desc">Fluffy steamed idlis with crispy medu vada, sambar & coconut chutney</div>
+            <span class="menu-item-tag tag-veg">● Veg</span>
+          </div>
+          <div class="menu-item-price">₹75</div>
+        </div>
+        <div class="menu-item" data-cat="breakfast">
+          <div>
+            <div class="menu-item-name">Rava Idli</div>
+            <div class="menu-item-desc">Semolina idlis tempered with cashews & curry leaves, a Bengaluru specialty</div>
+            <span class="menu-item-tag tag-veg">● Veg</span>
+          </div>
+          <div class="menu-item-price">₹80</div>
+        </div>
+        <div class="menu-item" data-cat="breakfast">
+          <div>
+            <div class="menu-item-name">Set Dosa</div>
+            <div class="menu-item-desc">Soft, spongy dosas served in a set of three with aromatic vegetable kurma</div>
+            <span class="menu-item-tag tag-veg">● Veg</span>
+          </div>
+          <div class="menu-item-price">₹85</div>
+        </div>
+        <!-- Mains -->
+        <div class="menu-item" data-cat="mains">
+          <div>
+            <div class="menu-item-name">South Indian Thali</div>
+            <div class="menu-item-desc">A grand platter with rice, sambar, rasam, 3 curries, curd, papad & dessert</div>
+            <span class="menu-item-tag tag-veg">● Veg</span>
+            <span class="menu-item-tag tag-popular">⭐ Popular</span>
+          </div>
+          <div class="menu-item-price">₹180</div>
+        </div>
+        <div class="menu-item" data-cat="mains">
+          <div>
+            <div class="menu-item-name">Chicken Curry Meals</div>
+            <div class="menu-item-desc">Steamed rice with spicy country-style chicken curry, dal & pickle</div>
+            <span class="menu-item-tag tag-nonveg">● Non-Veg</span>
+          </div>
+          <div class="menu-item-price">₹220</div>
+        </div>
+        <div class="menu-item" data-cat="mains">
+          <div>
+            <div class="menu-item-name">Mutton Pepper Fry</div>
+            <div class="menu-item-desc">Tender mutton pieces tossed in crushed pepper & aromatic spices</div>
+            <span class="menu-item-tag tag-nonveg">● Non-Veg</span>
+          </div>
+          <div class="menu-item-price">₹280</div>
+        </div>
+        <div class="menu-item" data-cat="mains">
+          <div>
+            <div class="menu-item-name">Paneer Butter Masala</div>
+            <div class="menu-item-desc">Soft paneer cubes in a rich, creamy tomato-cashew gravy</div>
+            <span class="menu-item-tag tag-veg">● Veg</span>
+          </div>
+          <div class="menu-item-price">₹200</div>
+        </div>
+        <!-- Biryani -->
+        <div class="menu-item" data-cat="biryani">
+          <div>
+            <div class="menu-item-name">Imperial Special Biryani</div>
+            <div class="menu-item-desc">Our house signature — fragrant basmati rice with succulent chicken, saffron & whole spices</div>
+            <span class="menu-item-tag tag-nonveg">● Non-Veg</span>
+            <span class="menu-item-tag tag-popular">⭐ Signature</span>
+          </div>
+          <div class="menu-item-price">₹250</div>
+        </div>
+        <div class="menu-item" data-cat="biryani">
+          <div>
+            <div class="menu-item-name">Mutton Dum Biryani</div>
+            <div class="menu-item-desc">Slow-cooked mutton in aromatic rice sealed with dough, served with raita</div>
+            <span class="menu-item-tag tag-nonveg">● Non-Veg</span>
+          </div>
+          <div class="menu-item-price">₹300</div>
+        </div>
+        <div class="menu-item" data-cat="biryani">
+          <div>
+            <div class="menu-item-name">Veg Hyderabadi Biryani</div>
+            <div class="menu-item-desc">Layered vegetable biryani with paneer, cashews & fragrant spices</div>
+            <span class="menu-item-tag tag-veg">● Veg</span>
+          </div>
+          <div class="menu-item-price">₹180</div>
+        </div>
+        <!-- Beverages -->
+        <div class="menu-item" data-cat="beverages">
+          <div>
+            <div class="menu-item-name">Filter Coffee</div>
+            <div class="menu-item-desc">Traditional South Indian filter kaapi served in a brass tumbler</div>
+            <span class="menu-item-tag tag-veg">● Veg</span>
+            <span class="menu-item-tag tag-popular">⭐ Must Try</span>
+          </div>
+          <div class="menu-item-price">₹40</div>
+        </div>
+        <div class="menu-item" data-cat="beverages">
+          <div>
+            <div class="menu-item-name">Masala Buttermilk</div>
+            <div class="menu-item-desc">Cool spiced buttermilk with curry leaves & roasted cumin</div>
+            <span class="menu-item-tag tag-veg">● Veg</span>
+          </div>
+          <div class="menu-item-price">₹35</div>
+        </div>
+        <div class="menu-item" data-cat="beverages">
+          <div>
+            <div class="menu-item-name">Fresh Lime Soda</div>
+            <div class="menu-item-desc">Refreshing sweet or salted lime soda with a hint of mint</div>
+            <span class="menu-item-tag tag-veg">● Veg</span>
+          </div>
+          <div class="menu-item-price">₹50</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-container">
+      <div class="gallery-header reveal">
+        <div class="section-label" style="justify-content: center;">Gallery</div>
+        <h2 class="section-title">A Feast for the Eyes</h2>
+        <p class="section-subtitle">Step inside our world of flavours and warm hospitality</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="images/hero.png" alt="Restaurant ambiance" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="images/food-spread.png" alt="South Indian food spread" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="images/biryani.png" alt="Signature biryani" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="images/thali.png" alt="Traditional thali" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="images/exterior.png" alt="Restaurant exterior" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="reviews">
+    <div class="testimonials-container">
+      <div class="testimonials-header reveal">
+        <div class="section-label" style="justify-content: center;">Reviews</div>
+        <h2 class="section-title">What Our Guests Say</h2>
+        <p class="section-subtitle">Thousands of happy diners share their Imperial experience</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The best South Indian thali in Shivaji Nagar! The sambar is absolutely divine and the filter coffee is a must-try. We've been coming here as a family for years."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">R</div>
+            <div>
+              <div class="testimonial-name">Rajesh Kumar</div>
+              <div class="testimonial-source">Google Review</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★☆</div>
+          <p class="testimonial-text">"Imperial's biryani is legendary in this area. The flavours are authentic and the portions are generous. Great value for money — highly recommended for biryani lovers!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">P</div>
+            <div>
+              <div class="testimonial-name">Priya Sharma</div>
+              <div class="testimonial-source">Google Review</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"A true institution in Bengaluru! The masala dosa is crispy perfection and the ambiance takes you back in time. Affordable prices and generous servings every single time."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">A</div>
+            <div>
+              <div class="testimonial-name">Arjun Reddy</div>
+              <div class="testimonial-source">Google Review</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-container">
+      <div class="contact-text reveal">
+        <div class="section-label">Visit Us</div>
+        <h2 class="section-title">We'd Love to See You</h2>
+        <p class="section-subtitle" style="color: rgba(255,255,255,0.6);">Come experience the warmth and flavours that have made us a Shivaji Nagar landmark</p>
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Address</h4>
+              <p>42/5, Bowring Hospital Rd, opposite Busstand, Near Bowring Hospital Central Street, Sheshadripuram, Shivaji Nagar, Bengaluru, Karnataka 560001</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:+918025588989" style="color: var(--gold); text-decoration: none;">+91 80 2558 8989</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🕐</div>
+            <div>
+              <h4>Hours</h4>
+              <p>Mon – Sun: 7:00 AM – 11:00 PM</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🍽️</div>
+            <div>
+              <h4>Services</h4>
+              <p>Dine-in · Takeaway · No-contact Delivery</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-map reveal">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.7!2d77.6033839!3d12.982079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9b44e6d%3A0xd01f41b6f9b6d4c0!2sImperial%20Restaurant!5e0!3m2!1sen!2sin!4v1681000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Imperial Restaurant on Google Maps"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <a href="#" class="footer-logo">
+        <div class="nav-logo-icon" style="width:36px;height:36px;font-size:1.1rem;">IR</div>
+        <span>Imperial Restaurant</span>
+      </a>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Imperial Restaurant, Shivaji Nagar, Bengaluru. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING ACTIONS -->
+  <div class="floating-actions">
+    <a href="tel:+918025588989" class="fab fab-call" title="Call Us" aria-label="Call Imperial Restaurant">📞</a>
+    <a href="https://wa.me/918025588989?text=Hi!%20I%27d%20like%20to%20reserve%20a%20table%20at%20Imperial%20Restaurant." class="fab fab-whatsapp" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp us">💬</a>
+  </div>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Mobile toggle
+    const mobileToggle = document.getElementById('mobileToggle');
+    const navLinks = document.getElementById('navLinks');
+    mobileToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => navLinks.classList.remove('active'));
+    });
+
+    // Menu category filter
+    const catBtns = document.querySelectorAll('.menu-cat-btn');
+    const menuItems = document.querySelectorAll('.menu-item');
+    catBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        catBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cat = btn.dataset.cat;
+        menuItems.forEach(item => {
+          if (cat === 'all' || item.dataset.cat === cat) {
+            item.style.display = 'flex';
+            item.style.animation = 'fadeInUp 0.4s ease';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Scroll reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
